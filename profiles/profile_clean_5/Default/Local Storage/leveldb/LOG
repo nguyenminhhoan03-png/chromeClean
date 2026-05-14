@@ -1,0 +1,8 @@
+2026/04/27-21:29:50.519 5afc Creating DB E:\Project_ItWebDev\Python\chromeClean\profiles\profile_clean_5\Default\Local Storage\leveldb since it was missing.
+2026/04/27-21:29:50.543 5afc Reusing MANIFEST E:\Project_ItWebDev\Python\chromeClean\profiles\profile_clean_5\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/27-21:46:41.625 4bcc Level-0 table #5: started
+2026/04/27-21:46:41.638 4bcc Level-0 table #5: 54982 bytes OK
+2026/04/27-21:46:41.669 4bcc Delete type=0 #3
+2026/04/27-21:48:36.307 5afc Level-0 table #7: started
+2026/04/27-21:48:36.375 5afc Level-0 table #7: 107898 bytes OK
+2026/04/27-21:48:36.406 5afc Delete type=0 #4

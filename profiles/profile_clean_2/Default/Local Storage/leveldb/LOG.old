@@ -1,0 +1,30 @@
+2026/04/27-00:03:36.953 6b8c Reusing MANIFEST E:\Project_ItWebDev\Python\chromeClean\profiles\profile_clean_2\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/27-00:03:36.963 6b8c Recovering log #20
+2026/04/27-00:03:36.969 6b8c Reusing old log E:\Project_ItWebDev\Python\chromeClean\profiles\profile_clean_2\Default\Local Storage\leveldb/000020.log 
+2026/04/27-00:06:43.366 4054 Level-0 table #25: started
+2026/04/27-00:06:43.373 4054 Level-0 table #25: 34641 bytes OK
+2026/04/27-00:06:43.376 4054 Delete type=0 #20
+2026/04/27-00:07:43.382 4054 Level-0 table #27: started
+2026/04/27-00:07:43.389 4054 Level-0 table #27: 48349 bytes OK
+2026/04/27-00:07:43.391 4054 Delete type=0 #24
+2026/04/27-00:16:43.371 4054 Level-0 table #29: started
+2026/04/27-00:16:43.377 4054 Level-0 table #29: 55233 bytes OK
+2026/04/27-00:16:43.380 4054 Delete type=0 #26
+2026/04/27-00:17:43.369 7b0 Level-0 table #31: started
+2026/04/27-00:17:43.378 7b0 Level-0 table #31: 49951 bytes OK
+2026/04/27-00:17:43.391 7b0 Delete type=0 #28
+2026/04/27-00:17:43.391 7b0 Compacting 4@0 + 1@1 files
+2026/04/27-00:17:43.409 7b0 Generated table #32@0: 205 keys, 266871 bytes
+2026/04/27-00:17:43.409 7b0 Compacted 4@0 + 1@1 files => 266871 bytes
+2026/04/27-00:17:43.411 7b0 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/04/27-00:17:43.417 7b0 Delete type=2 #22
+2026/04/27-00:17:43.417 7b0 Delete type=2 #25
+2026/04/27-00:17:43.417 7b0 Delete type=2 #27
+2026/04/27-00:17:43.417 7b0 Delete type=2 #29
+2026/04/27-00:17:43.417 7b0 Delete type=2 #31
+2026/04/27-00:30:43.372 4054 Level-0 table #34: started
+2026/04/27-00:30:43.378 4054 Level-0 table #34: 20292 bytes OK
+2026/04/27-00:30:43.381 4054 Delete type=0 #30
+2026/04/27-00:42:43.373 4054 Level-0 table #36: started
+2026/04/27-00:42:43.379 4054 Level-0 table #36: 25465 bytes OK
+2026/04/27-00:42:43.382 4054 Delete type=0 #33

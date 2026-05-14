@@ -1,0 +1,76 @@
+0:21:06 Media.Shown
+0:21:07 Media.Hidden
+0:21:07 Media.Shown
+0:21:09 TextSelectionChanged
+0:21:09 TextSelectionChanged
+0:21:09 TextSelectionChanged
+0:21:09 TextSelectionChanged
+0:21:10 TextSelectionChanged
+0:21:10 TextSelectionChanged
+0:21:12 Autofill_OnWillSubmitForm
+0:21:13 PasswordManager_LoginPassed
+0:21:37 Tab1 StartNav115 #renderer-script #link
+0:21:39 Tab1 FinishNav115
+0:21:39 Tab1 StartNav116 #renderer-script #link
+0:21:39 Tab1 FinishNav116
+0:21:39 Tab1 StartNav117 #renderer-script #link
+0:21:39 Tab1 FinishNav117
+0:21:39 Tab1 StartNav118 #renderer-script #auto_subframe
+0:21:39 Tab1 FinishNav118
+0:21:39 Tab1 PageLoad
+0:21:40 Tab1 PageLoad
+0:21:40 Tab1 StartNav119 #renderer-script #auto_subframe
+0:21:40 Tab1 FinishNav119
+0:21:40 Tab1 PageLoad
+0:21:40 Tab1 StartNav120 #renderer-script #auto_subframe
+0:21:40 Tab1 FinishNav120
+0:21:40 Tab1 PageLoad
+0:21:43 Tab1 StartNav121 #renderer-script #auto_subframe
+0:21:43 Tab1 FinishNav121
+0:21:43 Tab1 PageLoad
+0:21:43 Tab1 StartNav122 #renderer-script #auto_subframe
+0:21:43 Tab1 FinishNav122
+0:21:43 Tab1 PageLoad
+0:21:46 Widget Closed: PasswordSaveUpdateView
+0:21:47 Tab1 StartNav123 #renderer-script #auto_subframe
+0:21:47 Tab1 FinishNav123
+0:21:47 Tab1 PageLoad
+0:21:47 Tab1 StartNav124 #renderer-script #auto_subframe
+0:21:47 Tab1 FinishNav124
+0:21:47 Tab1 PageLoad
+0:21:47 Tab1 StartNav125 #renderer-script #auto_subframe
+0:21:47 Tab1 StartNav126 #renderer-script #auto_subframe
+0:21:47 Tab1 FinishNav126
+0:21:47 Tab1 PageLoad
+0:21:47 Tab1 FinishNav125
+0:21:47 Tab1 PageLoad #failure
+0:21:58 TextSelectionChanged
+0:22:03 TextSelectionChanged
+0:22:04 TextSelectionChanged
+0:22:04 TextSelectionChanged
+0:22:04 TextSelectionChanged
+0:22:04 TextSelectionChanged
+0:22:05 TextSelectionChanged
+0:22:05 TextSelectionChanged
+0:22:05 TextSelectionChanged
+0:22:06 TextSelectionChanged
+0:22:14 Media.Hidden
+0:22:17 Media.Shown
+0:22:19 TextSelectionChanged
+0:22:19 TextSelectionChanged
+0:22:20 TextSelectionChanged
+0:22:20 TextSelectionChanged
+0:22:20 TextSelectionChanged
+0:22:20 TextSelectionChanged
+0:22:23 PasswordManager_LoginPassed
+0:22:29 Widget Closed: TabHoverCardBubbleView
+0:22:29 CloseTab_Active
+0:22:29 CloseTab_NoAlertIndicator
+0:22:29 Widget Closed: PasswordSaveUpdateView
+0:22:29 Browser1 Close Tab3 at 1
+0:22:29 Media.Hidden
+0:22:32 Tab1 RenderProcessGone
+0:22:32 Browser1 Close Tab1 at 0
+0:22:32 Widget Closed: BrowserWidget
+0:22:32 Widget Closed: BrowserWidget
+0:22:32 Shutdown

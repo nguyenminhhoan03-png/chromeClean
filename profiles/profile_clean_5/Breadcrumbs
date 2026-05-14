@@ -1,0 +1,50 @@
+0:16:52 Tab4 FinishNav264
+0:16:52 Tab4 PageLoad
+0:16:52 Tab4 StartNav265 #renderer-script #auto_subframe
+0:16:52 Tab4 FinishNav265
+0:16:52 Tab4 PageLoad
+0:16:52 Tab4 StartNav266 #renderer-script #auto_subframe
+0:16:52 Tab4 FinishNav266
+0:16:52 Tab4 PageLoad
+0:16:54 Tab4 StartNav267 #renderer-script #auto_subframe
+0:16:54 Tab4 FinishNav267
+0:16:54 Tab4 PageLoad
+0:16:54 Tab4 StartNav268 #renderer-script #auto_subframe
+0:16:54 Tab4 FinishNav268
+0:16:54 Tab4 PageLoad
+0:16:56 Widget Closed: StatusBubble
+0:17:20 Media.Hidden
+0:17:35 Media.Shown
+0:17:40 Media.Hidden
+0:18:16 Media.Shown
+0:18:17 Media.Hidden
+0:18:51 Media.Shown
+0:18:51 Media.Hidden
+0:19:06 Media.Shown
+0:19:07 Media.Hidden
+0:19:23 Media.Shown
+0:19:23 Media.Hidden
+0:20:17 Media.Shown
+0:20:19 Media.Hidden
+0:20:48 Media.Shown
+0:20:49 Media.Hidden
+0:20:52 Media.Shown
+0:20:53 Media.Hidden
+0:21:59 Media.Shown
+0:21:59 Media.Hidden
+0:22:20 Media.Shown
+0:22:24 Media.Hidden
+0:22:25 Media.Shown
+0:22:32 Media.Hidden
+0:22:33 Media.Shown
+0:22:39 Media.Hidden
+0:22:40 Media.Shown
+0:22:42 Browser2 Close Tab2 at 0
+0:22:42 Widget Closed: BrowserWidget
+0:22:44 Browser3 Close Tab3 at 0
+0:22:44 Widget Closed: BrowserWidget
+0:22:47 Browser1 Closed 2 tabs
+0:22:48 Widget Closed: BrowserWidget
+0:22:48 Media.Hidden
+0:22:48 Widget Closed: BrowserWidget
+0:22:49 Shutdown

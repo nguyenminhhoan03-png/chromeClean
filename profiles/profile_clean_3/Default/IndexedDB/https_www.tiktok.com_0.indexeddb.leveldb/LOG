@@ -1,0 +1,7 @@
+2026/04/27-21:47:12.858 1768 Reusing MANIFEST E:\Project_ItWebDev\Python\chromeClean\profiles\profile_clean_3\Default\IndexedDB\https_www.tiktok.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/27-21:47:12.860 1768 Recovering log #3
+2026/04/27-21:47:12.885 1768 Reusing old log E:\Project_ItWebDev\Python\chromeClean\profiles\profile_clean_3\Default\IndexedDB\https_www.tiktok.com_0.indexeddb.leveldb/000003.log 
+2026/04/27-21:52:21.196 6acc Level-0 table #5: started
+2026/04/27-21:52:21.208 6acc Level-0 table #5: 37864 bytes OK
+2026/04/27-21:52:21.211 6acc Delete type=0 #3
+2026/04/27-21:52:21.212 6acc Manual compaction at level-0 from (begin) .. (end); will stop at (end)

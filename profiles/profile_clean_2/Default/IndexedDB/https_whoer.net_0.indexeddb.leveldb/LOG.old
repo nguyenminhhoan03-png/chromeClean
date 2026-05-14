@@ -1,0 +1,7 @@
+2026/04/26-23:54:20.603 2814 Reusing MANIFEST E:\Project_ItWebDev\Python\chromeClean\profiles\profile_clean_2\Default\IndexedDB\https_whoer.net_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/26-23:54:20.603 2814 Recovering log #4
+2026/04/26-23:54:20.603 2814 Reusing old log E:\Project_ItWebDev\Python\chromeClean\profiles\profile_clean_2\Default\IndexedDB\https_whoer.net_0.indexeddb.leveldb/000004.log 
+2026/04/26-23:54:26.245 2770 Level-0 table #8: started
+2026/04/26-23:54:26.247 2770 Level-0 table #8: 1385 bytes OK
+2026/04/26-23:54:26.252 2770 Delete type=0 #4
+2026/04/26-23:54:26.252 41f4 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

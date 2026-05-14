@@ -1,0 +1,11 @@
+services:
+  chrome_clean_app:
+    build: .
+    container_name: chrome_clean_app
+    restart: unless-stopped
+    ports:
+      - "5900:5900"
+    volumes:
+      - ./data:/app/data
+      - ./profiles:/app/profiles
+    shm_size: "1gb"
